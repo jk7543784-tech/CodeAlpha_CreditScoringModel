@@ -80,12 +80,6 @@ python train.py
 python predict.py
 ```
 
-### Can be used both for train and predictoin
-```powershell
-python features.py
-python features_v2.py
-```
-
 ## Limitations
 - The dataset contains only 1,000 records.
 - The model does not identify every bad credit-risk applicant correctly.
